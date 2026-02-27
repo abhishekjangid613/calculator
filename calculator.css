@@ -1,0 +1,35 @@
+body{
+    background-color: rgb(89, 89, 148);
+    display: flex;
+    justify-content: center;
+    margin-top: 75px;
+    background-image: url('calc1.jpg');
+
+}
+.calculator{
+    border: 1px solid rgb(184, 164, 164);
+    border-radius: 5px;
+    width: 150px;
+    background-color:rgb(89, 89, 148) ;
+    
+    
+}
+#digit{
+    margin: 8px;
+    width: 85%;
+    font-size: 10px;
+    color:rgb(79, 79, 180);
+    
+}
+.containor{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.button{
+    width: 40px;
+    margin: 3px;
+    border-radius: 2px;
+    color:rgb(79, 79, 180);
+
+}
